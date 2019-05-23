@@ -17,12 +17,9 @@
 - A small physical location in your computer, usually in the RAM, where data are temporally gathered, wait, and are eventually sent out for processing during streaming
 
 example
-`
-// creating a buffer of size 4
-const buffer = Buffer.alloc(4);
 
-// creating a buffer with actual content
-const buffer1 = Buffer.from("hello buffer");
+`// creating a buffer of size 4`
+`const buffer = Buffer.alloc(4);`
 
-
-`
+`// creating a buffer with actual content`
+`const buffer1 = Buffer.from("hello buffer");`
