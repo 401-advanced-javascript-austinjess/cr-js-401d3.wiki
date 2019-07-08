@@ -54,3 +54,16 @@ constructor(props) {
 }
 ```
 
+### Integrating Express into React and Socket.IO
+
+- Inside the server repo, in app.js you can first create a server and then just pass that server into the socketIo function we imported
+
+```
+const express = require("express");
+const http = require("http");
+const socketIo = require("socket.io");
+
+const server = http.createServer(app);
+const io = socketIo(server);
+```
+
